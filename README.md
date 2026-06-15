@@ -1,4 +1,4 @@
-# 🚕 NYC Taxi Trip Analysis
+# Taxi Trip Analysis
 
 ## Overview
 
